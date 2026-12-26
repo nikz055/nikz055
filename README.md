@@ -1,63 +1,21 @@
-<h1 align="center">Nikhil Rajiv</h1>
+# Hi, I'm Nikhil
 
-<p align="center">
-  <b>AI engineering · applied machine learning · efficient AI on edge devices</b><br>
-  M.Tech in Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore
-</p>
+I'm a software engineer who builds with AI. Right now I'm working on putting local, open-weight models into software products.
 
-<p align="center">
-  <a href="https://linkedin.com/in/nikhil-rajiv"><img src="https://img.shields.io/badge/LinkedIn-nikhil--rajiv-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+[Portfolio](https://nikz055.github.io) · [LinkedIn](https://linkedin.com/in/nikhil-rajiv)
 
----
+## Built on open-weight models
 
-## About
+- **[Tax Saathi](https://github.com/nikz055/Tax-Saathi)**: reads GST invoices with a small model on your own computer, checks the answer with rules, and leaves the final call to a person. Client files never leave the machine. Java, Spring Boot and React.
+- **[SmolEdgeVLM](https://aie25014-website.vercel.app/)**: image captioning on a 2 GB Jetson Nano. The first word now arrives 42% sooner, with 96% of the caption quality kept. PyTorch.
+- **[Pramaan](https://github.com/nikz055/Pramaan)** (in progress): ask a question across many research papers and see the figure the answer came from. Built on Patram, an open-weight 7B model. Python.
 
-I'm an M.Tech AI student with an electronics and computer engineering background. Most of my work starts with a
-measurement: where the time goes in a model, which signal actually drives a prediction, or what a system does when two
-requests arrive at once. I then build the smallest change that fixes what the measurement shows, and check that it
-did.
+## Other software I've built
 
-I work across predictive modelling on engineering data, explainable ML, vision-language models on constrained
-hardware, and LLM applications where deterministic code keeps the model in check. Before the M.Tech I worked as a
-full-stack developer on battery-performance data pipelines and dashboards.
+- **[Rishta Vaani](https://github.com/nikz055/Rishta-Vaani)**: a family chat where the grandkids write in English and Nani hears it in Hindi. FastAPI, WebSockets and PostgreSQL. [Try it](https://rishta-vaani.onrender.com) or [watch the demo](https://youtu.be/j7TcyL2UI4Q).
+- **[Pehla Call](https://github.com/nikz055/Pehla-Call)**: turns a pile of resumes into a list of who to call first, with a quote behind every reason. Next.js and TypeScript. [Try it](https://pehla-call.vercel.app).
+- **[TraceFix](https://github.com/nikz055/TraceFix)** (in progress): five Spring Boot services that process test payments, and soon an agent that finds out why one failed.
+- **[Trip-Planning Agent](https://github.com/nikz055/Trip-Planning-Agent)**: plans a city trip from one sentence, then checks the plan before you see it. FastAPI and PostgreSQL.
+- **[DieDiff](https://github.com/nikz055/DieDiff-Reference-Based-PCB-Defect-Inspection)**: finds 97% of the labelled defects on the DeepPCB test boards with classical computer vision and no neural network. C++.
 
-## Currently
-
-- **Token reduction in vision encoders**: merging, pruning and how to recover the quality they cost.
-- **LLM agents with hard limits**: language models that propose actions, with code that verifies them before anything
-  happens.
-- **Calibrated prediction**: models that can say "not sure yet" instead of forcing a yes or no.
-
----
-
-## Skills
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,js,react,nextjs,tailwind,fastapi,postgres,git&perline=12" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, JavaScript, React, Next.js, Tailwind CSS, FastAPI, PostgreSQL, Git">
-</p>
-
-**Used in my projects**
-
-| Area | Tools and methods |
-|---|---|
-| Languages | Python, SQL, JavaScript |
-| Machine learning and deep learning | PyTorch, TensorFlow, scikit-learn, XGBoost, SHAP, predictive modelling, model calibration |
-| Data analysis and visualisation | Pandas, NumPy, Plotly, Matplotlib, exploratory data analysis, statistics |
-| Computer vision | OpenCV, YOLOv8, vision-language models, image captioning |
-| Backend and web | FastAPI, PostgreSQL, React, Next.js, Tailwind CSS, pytest |
-
-**Studying and exploring**
-
-| Domain | Topics |
-|---|---|
-| Applied machine learning | Statistical learning, explainable AI, predictive maintenance, model evaluation and interpretation |
-| Computer vision and generative AI | Vision-language models, multimodal AI, large language models, LLM agents |
-| Efficient AI and edge computing | Lightweight networks, token reduction and merging, latency and memory-efficient inference, on-device deployment |
-
----
-
-<p align="center">
-  Open to conversations about edge AI, applied ML and internship or full-time roles.<br>
-  <a href="https://linkedin.com/in/nikhil-rajiv">LinkedIn</a> · <a href="https://github.com/nikz055">GitHub</a>
-</p>
+I'm open to Software Engineer and AI Engineer roles.
