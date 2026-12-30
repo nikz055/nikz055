@@ -20,8 +20,8 @@ I'm a software engineer who builds with AI. Right now I'm working on putting loc
       <p><sub>Java · Spring Boot · React · Ollama</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://aie25014-website.vercel.app/"><img src="assets/smoledgevlm.png" width="100%" alt="SmolEdgeVLM: time to the first word drops from 2.53 seconds to 1.46 seconds"></a>
-      <h3><a href="https://aie25014-website.vercel.app/">SmolEdgeVLM</a></h3>
+      <img src="assets/smoledgevlm.png" width="100%" alt="SmolEdgeVLM: time to the first word drops from 2.53 seconds to 1.46 seconds">
+      <h3>SmolEdgeVLM</h3>
       <p>Image captioning on a 2 GB Jetson Nano. The first word arrives 42% sooner, with 96% of the caption quality kept.</p>
       <p><sub>PyTorch · Hugging Face · Jetson Nano</sub></p>
     </td>
