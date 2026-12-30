@@ -44,7 +44,7 @@ I'm a software engineer who builds with AI. Right now I'm working on putting loc
 
 ## More
 
-- **[Pramaan](https://github.com/nikz055/Pramaan)**: ask a question across many research papers and see the figure the answer came from. Works in English, Hindi and Malayalam, and is built on Patram, an open-weight 7B model. Python.
+- **[Pramaan](https://github.com/nikz055/Pramaan)**: ask a question across many research papers and see the figure the answer came from. Works in English, Hindi and Malayalam, and is built on Patram, an open-weight 7B model. Python. [Watch the demo](https://youtu.be/o1tAnMlXAGo).
 - **[DieDiff](https://github.com/nikz055/DieDiff-Reference-Based-PCB-Defect-Inspection)**: finds 97% of the labelled defects on the DeepPCB test boards with classical computer vision and no neural network. C++.
 - **[Trip-Planning Agent](https://github.com/nikz055/Trip-Planning-Agent)**: plans a city trip from one sentence, then checks the plan before you see it. Python.
 
