@@ -36,7 +36,7 @@ I'm a software engineer who builds with AI. Right now I'm working on putting loc
     <td width="50%" valign="top">
       <a href="https://github.com/nikz055/Pehla-Call"><img src="assets/pehla-call.png" width="100%" alt="Pehla Call: a ranked call list with quotes from a resume beside it"></a>
       <h3><a href="https://github.com/nikz055/Pehla-Call">Pehla Call</a></h3>
-      <p>Turns a pile of resumes into a list of who to call first, with a quote behind every reason. <a href="https://pehla-call.vercel.app">Try it</a>.</p>
+      <p>Turns a pile of resumes into a list of who to call first, with a quote behind every reason. <a href="https://pehla-call.vercel.app">Try it</a> or <a href="https://youtu.be/DjZY9T2cFHE">watch the demo</a>.</p>
       <p><sub>Next.js · TypeScript · SQLite · Gemini</sub></p>
     </td>
   </tr>
