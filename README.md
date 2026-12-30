@@ -42,14 +42,14 @@ I'm a software engineer who builds with AI. Right now I'm working on putting loc
   </tr>
 </table>
 
-## In progress
-
-- **[Pramaan](https://github.com/nikz055/Pramaan)**: ask a question across many research papers and see the figure the answer came from. Built on Patram, an open-weight 7B model.
-- **[TraceFix](https://github.com/nikz055/TraceFix)**: five Spring Boot services that process test payments, and soon an agent that finds out why one failed.
-
 ## More
 
+- **[Pramaan](https://github.com/nikz055/Pramaan)**: ask a question across many research papers and see the figure the answer came from. Works in English, Hindi and Malayalam, and is built on Patram, an open-weight 7B model. Python.
 - **[DieDiff](https://github.com/nikz055/DieDiff-Reference-Based-PCB-Defect-Inspection)**: finds 97% of the labelled defects on the DeepPCB test boards with classical computer vision and no neural network. C++.
 - **[Trip-Planning Agent](https://github.com/nikz055/Trip-Planning-Agent)**: plans a city trip from one sentence, then checks the plan before you see it. Python.
+
+## In progress
+
+- **[TraceFix](https://github.com/nikz055/TraceFix)**: five Spring Boot services that process test payments, and soon an agent that finds out why one failed.
 
 I'm open to Software Engineer and AI Engineer roles.
