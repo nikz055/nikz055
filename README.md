@@ -16,7 +16,7 @@ I'm a software engineer who builds with AI. Right now I'm working on putting loc
     <td width="50%" valign="top">
       <a href="https://github.com/nikz055/Tax-Saathi"><img src="assets/tax-saathi.png" width="100%" alt="Tax Saathi: a month of GST invoices, with the doubtful ones marked for review"></a>
       <h3><a href="https://github.com/nikz055/Tax-Saathi">Tax Saathi</a></h3>
-      <p>Reads GST invoices with a small open-weight model, checks the answer with rules, and leaves the final call to a person. Client files never leave the machine.</p>
+      <p>Reads GST invoices with a small open-weight model, checks the answer with rules, and leaves the final call to a person. Client files never leave the machine. <a href="https://youtu.be/ClWYG6mvkeA">Watch the demo</a>.</p>
       <p><sub>Java · Spring Boot · React · Ollama</sub></p>
     </td>
     <td width="50%" valign="top">
